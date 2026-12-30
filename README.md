@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/anton-pashkevich-257346233/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="mailto:anton.pashkevich97@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
-  Wrocław, Poland &nbsp;·&nbsp; EU citizen
+  Wroclaw, Poland &nbsp;·&nbsp; EU citizen
 </p>
 
 I design and ship Unity applications for VR, mobile and web: clear architecture,
