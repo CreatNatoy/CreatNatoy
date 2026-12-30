@@ -62,6 +62,10 @@ Small, focused examples:
 - [DesignPatternsUnity](https://github.com/CreatNatoy/DesignPatternsUnity): design patterns, one scene each
 - [Visualizing-Equations-Math-for-Game-Devs](https://github.com/CreatNatoy/Visualizing-Equations-Math-for-Game-Devs): dot product, cross product and quaternions, visualized
 
+## 3D art and VFX
+
+Additional portfolio: [3D Art & Unity VFX on ArtStation](https://www.artstation.com/user-7329874)
+
 ## How I use AI
 
 I use Claude Code, Codex and MCP for Unity as engineering tools. I define the architecture,
