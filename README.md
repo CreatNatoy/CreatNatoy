@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/anton-pashkevich-257346233/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/anton-pashkevich97/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="mailto:anton.pashkevich97@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
   Wroclaw, Poland &nbsp;·&nbsp; EU citizen
 </p>
